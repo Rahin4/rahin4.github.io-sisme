@@ -1,274 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-   
-    <script src="https://kit.fontawesome.com/4d35c83188.js" crossorigin="anonymous"></script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sisme Music_Streaming</title>
-    <link rel="stylesheet" href="audio.css">
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ataharul Islam Rahin - economics, AI research, data analysis, and software development portfolio">
+  <title>Ataharul Islam Rahin</title>
+  <style>
+    :root { --ink:#111827; --muted:#64748b; --accent:#2563eb; --paper:#f8fafc; --line:#e2e8f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; }
+    a { color:var(--accent); text-decoration:none; }
+    .shell { max-width:1080px; margin:auto; padding:32px 24px 64px; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:72px; }
+    nav strong { font-size:18px; }
+    nav div { display:flex; gap:20px; }
+    .hero { max-width:760px; margin-bottom:72px; }
+    .eyebrow { color:var(--accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:13px; }
+    h1 { font-size:clamp(42px,8vw,76px); line-height:1.05; margin:12px 0 20px; letter-spacing:-.04em; }
+    .lead { max-width:680px; font-size:20px; color:var(--muted); }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .button { display:inline-block; padding:12px 18px; border-radius:10px; background:var(--ink); color:white; font-weight:700; }
+    .button.secondary { background:white; color:var(--ink); border:1px solid var(--line); }
+    section { margin-top:48px; }
+    h2 { font-size:30px; margin-bottom:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+    .card { background:white; border:1px solid var(--line); border-radius:14px; padding:22px; }
+    .card h3 { margin:0 0 8px; }
+    .card p { color:var(--muted); margin:0; }
+    footer { margin-top:72px; border-top:1px solid var(--line); padding-top:24px; color:var(--muted); }
+  </style>
 </head>
 <body>
-    <header>
-        <!-- sidemenu bar -->
-        <div class="sidemenu">
-
-            <div class="playlist">
-                <i class="fa-solid fa-compact-disc"></i>
-                <h1 style="color: rgb(255, 238, 0);">sisme_Music-streaming</h1>
-            </div>
-            
-            <div class="playlistdropbox">
-                <!-- playlist folders section -->
-             <!-- <ul> 
-                <i class="fa-solid fa-folder"></i> 
-                 <li>your favourite</li> 
-                
-            </ul>
-            <ul> 
-                <i class="fa-solid fa-folder"></i> 
-                 <li id="coldplayfolder">ColdPlay</li> 
-                
-            </ul> -->
-       
-            </div>
-              <!-- ending of sidemenu upper side -->
-              <!-- beggining of the song collection side -->
-              <h1 class="allsong">all songs</h1>
-              <div class="songcollection">
-               
-                <div class="songsonebyone">
-                  <span class="indexinallsong">1</span>
-                    <img src="C:\Users\ATAHARUL ISLAM\Downloads\cheshire-cat-3840x2400.jpg" alt="" class="images">
-                    <div class="songdetail-inone">
-                   <h2 class="songname">fix-you</h2>
-                   <h3 class="band"> coldplay</h3>
-                  
-                  </div>     
-                  <i class="fa-solid fa-play" id="inplay" ></i>
-                  </div>
-
-              </div>
-
-              <div class="hell"></div>
-             
-              
-
-              <!-- end of song collection side at the end  -->
-        </div>
-        <!-- ending of the side menu bAR -->
-        <div class="headingpart">
-          <!-- <div class="kontainer">
-            <i class="fa-solid fa-bars-staggered">s</i>
-            <input type="text" placeholder="search the music" class="mainsearch">
-            
-          </div> -->
-          <div class=" navelements">
-            <ul class="ulofli">
-              <li class="sisme">Sisme</li>
-              <li class="songsli">SONGS</li>
-              <li class="playlistli">PLAYLIST</li>
-              <li class="aboutuss">ABOUT US</li>
-              <div class="search">
-                <i class="fa-solid fa-magnifying-glass" ></i>
-                
-                <!-- <button class="srcbtn">search</button> -->
-              </div>
-              <input type="text" placeholder="search the music" class="mainsearch">
-              
-            </ul>
-           
-          </div>
-        </div>
-       
-
-        <div class="playingarea">
-          <div class="heroimg"> 
-            
-          </div>
-          <!-- <div class="headingpart">
-          <div class="kontainer">
-            <i class="fa-solid fa-bars-staggered">s</i>
-            <input type="text" placeholder="search the music" class="mainsearch"><button class="srcbtn2">search</button>
-          </div>
-          <div class=" navelements">
-            <ul>
-              <li class="sisme">Sisme</li>
-              <li>SONGS</li>
-              <li>PLAYLIST</li>
-              <li>ABOUT US</li>
-              <div class="search">
-                <i class="fa-solid fa-magnifying-glass" ></i>
-                <input type="text" placeholder="search the music" class="mainsearch">
-                <button class="srcbtn">search</button>
-              </div>
-            </ul>
-          </div>
-        </div> -->
-
-        
-
-          <div class="habibsong">
-            <p>Creator's Favourite:fix-you  by <button class="coldplaybtn">coldplay</button> <br>
-              this song has propelled me to move forward in my hard times, still it motivates me;<br>
-              click and sing with me:when you try your best but you couldnot succedd;<button class="btnhabib">play</button>
-            </p>
-            
-          </div>
-          <div class="trending">
-            <h1>trending</h1>
-          </div>
-          <div class="popularsongs">
-            
-          
-            
-            <div class="popsonsec">
-              <img src="img/colsplay.jpeg" alt="" class="imgson">
-              <div class="info-on-img">
-              <h3>universe</h3>
-                <span>coldplay</span>
-                <!-- <div class="playonimg">
-                  <i class="fa-regular fa-circle-play" id="playonimglogo"></i>
-                </div> -->
-              </div>
-            
-            </div>
-             <!-- finish -->
-           
-           
-            </div>
-            
-            
-           <!-- <div class="singer">
-          <div class="artistlogo">
-            <h1>FAMOUS ARTIST</h1>
-            <button class="buttonicon">VIEW ALL</button>
-          </div>
-          <div class="singerinfo">
-            <p class="singerinfop">COLDPLA-heavern Y</p>
-          </div>
-        </div> -->
-        <!-- <div class="songcategory">song by categories <button class="seeall">see all</button></div> -->
-
-        <!-- <div class="categories">
-          <a href=""><button class="categorybtn">bangla<button></a>
-           <a href=""><button class="categorybtn"  >hindi</button></a>
-          <a href=""><button class="categorybtn">english</button></a>
-          <a href=""><button class="categorybtn">Creator's favourite</button></a>
-          <a href=""><button class="categorybtn">artists</button></a>
-         
-
-        </div> -->
-           
-           </div>
-
-           <div class="songslielem">
-            <div class="songslielemheading">
-              <h1>all songs</h1>
-              <h1>sisme</h1>
-            </div>
-
-            <div class="aboveitems">
-            <div class="songsonebyone11">
-              <span class="indexinallsong11">1</span>
-                <img src="C:\Users\ATAHARUL ISLAM\Downloads\cheshire-cat-3840x2400.jpg" alt="" class="images">
-                <div class="songdetail-inone11">
-               <!-- <h2 class="songname">fix-you</h2>
-               <h3 class="band"> coldplay</h3> -->
-              
-              </div>     
-              <i class="fa-solid fa-play" id="inplay11" ></i>
-              </div>
-            </div>
-          </div>
-
-
-
-
-          <div class="playlistelem">
-            
-          <div class="allplaylistname">
-            <h1>playlists</h1>
-            <h1>sisme</h1>
-          </div>
-
-          <div class="topmostcontainer">
-          <div class="topcontainer"></div>
-          
+  <main class="shell">
+    <nav>
+      <strong>Ataharul Islam Rahin</strong>
+      <div>
+        <a href="https://github.com/Rahin4">GitHub</a>
+        <a href="#projects">Projects</a>
       </div>
-      <div class="lowerplaylist">
-      </div>  
-          </div>
+    </nav>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-          <div class="aboutuselem">
-            <p class="pinabout">hey guys <br>
-              it is my first github project 
-              <h1>-RAHIN ISLAM</h1>
-            </p>
-          </div>
-
-         <!-- </div>
-
-        
-           </div> -->
-
-<!-- begining of masterplay -->
-
-        <div class="masterplay">
-            <div class="musicelements">
-                <i class="fa-solid fa-backward-step" id="backbtn"></i>
-                <i class="fa-solid fa-circle-play" id="playbtn"></i>
-                <i class="fa-solid fa-forward-step" id="forwardboo"></i>
-                <!-- <i class="fa-solid fa-rotate" id="rotate"></i> -->
-                
-                  <i class="fa-solid fa-volume-high" id="volume"> </i>
-                  <input type="range" value="1" min="0" max="1" step="0.2" class="rangevol">
-                  
-                  
-                
-                <i class="fa-solid fa-cloud-arrow-down"></i>
-                
-            </div>
-            <div class="playingtime"> <input type="range" class="rangetime" value="0">
-              <span class="duracurr">project BY Rahin</span>
-                
-    </div>
-    <div class="songdetails">
-      <h2></h2>
-      <span></span> </div>
-      <img src="t.gif" alt="playing" class="playinggif">
-
-    </div>
-    <!-- ending of masterplay -->
-                 
-        
+    <header class="hero">
+      <div class="eyebrow">Economics · AI · Data · Software</div>
+      <h1>Tech enthusiast pursuing economics and AI research.</h1>
+      <p class="lead">I build reproducible research and practical software projects across econometrics, machine learning, Python, JavaScript, Node.js, and full-stack development.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/Rahin4">View GitHub</a>
+        <a class="button secondary" href="#projects">Explore Projects</a>
+      </div>
     </header>
 
-    
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <a class="card" href="https://github.com/Rahin4/Renewable-Energy-Integration-and-Energy-System-Efficiency">
+          <h3>Renewable Energy &amp; Grid Losses</h3>
+          <p>Panel econometrics and reproducible Stata research on energy-system efficiency.</p>
+        </a>
+        <a class="card" href="https://github.com/Rahin4/Ai-Adoption-and-Job-replacement-Study">
+          <h3>AI Adoption &amp; Employment</h3>
+          <p>Cross-country research on the relationship between technology adoption and employment.</p>
+        </a>
+        <a class="card" href="https://github.com/Rahin4/tuhin-site">
+          <h3>Portfolio &amp; CMS</h3>
+          <p>Next.js, Express, SQLite, Zod, authentication, and an admin content system.</p>
+        </a>
+        <a class="card" href="https://github.com/Rahin4/Coaching_app">
+          <h3>Coaching App</h3>
+          <p>A Python project for organizing coaching workflows and practice activities.</p>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Interests</h2>
+      <div class="grid">
+        <div class="card"><h3>Applied Economics</h3><p>Energy economics, labor markets, policy analysis, and causal inference.</p></div>
+        <div class="card"><h3>Artificial Intelligence</h3><p>AI adoption, economic outcomes, and data-driven research.</p></div>
+        <div class="card"><h3>Data &amp; Software</h3><p>Python, Stata, R, JavaScript, Node.js, APIs, and full-stack development.</p></div>
+      </div>
+    </section>
+
+    <footer>© 2026 Ataharul Islam Rahin · Sylhet, Bangladesh</footer>
+  </main>
 </body>
-<script src="audio.js"></script>
 </html>
