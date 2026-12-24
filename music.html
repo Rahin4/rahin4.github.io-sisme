@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <script src="https://kit.fontawesome.com/4d35c83188.js" crossorigin="anonymous"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music App</title>
+    <link rel="stylesheet" href="audio.css">
+
+</head>
+<body>
+    <header>
+        <!-- sidemenu bar -->
+        <div class="sidemenu">
+
+            <div class="playlist">
+                <i class="fa-solid fa-compact-disc"></i>
+                <h1 style="color: rgb(255, 238, 0);">Music App</h1>
+            </div>
+
+            <div class="playlistdropbox">
+                <!-- playlist folders section -->
+             <!-- <ul>
+                <i class="fa-solid fa-folder"></i>
+                 <li>your favourite</li>
+
+            </ul>
+            <ul>
+                <i class="fa-solid fa-folder"></i>
+                 <li id="coldplayfolder">ColdPlay</li>
+
+            </ul> -->
+
+            </div>
+              <!-- ending of sidemenu upper side -->
+              <!-- beggining of the song collection side -->
+              <h1 class="allsong">all songs</h1>
+              <div class="songcollection"></div>
+
+              <div class="hell"></div>
+
+
+
+              <!-- end of song collection side at the end  -->
+        </div>
+        <!-- ending of the side menu bAR -->
+        <div class="headingpart">
+          <!-- <div class="kontainer">
+            <i class="fa-solid fa-bars-staggered">s</i>
+            <input type="text" placeholder="search the music" class="mainsearch">
+
+          </div> -->
+          <div class=" navelements">
+            <ul class="ulofli">
+              <li class="sisme">Sisme</li>
+              <li class="songsli">SONGS</li>
+              <li class="playlistli">PLAYLIST</li>
+              <li class="aboutuss">ABOUT US</li>
+              <div class="search">
+                <i class="fa-solid fa-magnifying-glass" ></i>
+
+                <!-- <button class="srcbtn">search</button> -->
+              </div>
+              <input type="text" placeholder="search the music" class="mainsearch">
+
+            </ul>
+
+          </div>
+        </div>
+
+
+        <div class="playingarea">
+          <div class="heroimg">
+
+          </div>
+          <!-- <div class="headingpart">
+          <div class="kontainer">
+            <i class="fa-solid fa-bars-staggered">s</i>
+            <input type="text" placeholder="search the music" class="mainsearch"><button class="srcbtn2">search</button>
+          </div>
+          <div class=" navelements">
+            <ul>
+              <li class="sisme">Sisme</li>
+              <li>SONGS</li>
+              <li>PLAYLIST</li>
+              <li>ABOUT US</li>
+              <div class="search">
+                <i class="fa-solid fa-magnifying-glass" ></i>
+                <input type="text" placeholder="search the music" class="mainsearch">
+                <button class="srcbtn">search</button>
+              </div>
+            </ul>
+          </div>
+        </div> -->
+
+
+
+          <div class="habibsong">
+            <p>Creator's Favourite:fix-you  by <button class="coldplaybtn">coldplay</button> <br>
+              this song has propelled me to move forward in my hard times, still it motivates me;<br>
+              click and sing with me:when you try your best but you couldnot succedd;<button class="btnhabib">play</button>
+            </p>
+
+          </div>
+          <div class="trending">
+            <h1>trending</h1>
+          </div>
+          <div class="popularsongs"></div>
+
+
+           <!-- <div class="singer">
+          <div class="artistlogo">
+            <h1>FAMOUS ARTIST</h1>
+            <button class="buttonicon">VIEW ALL</button>
+          </div>
+          <div class="singerinfo">
+            <p class="singerinfop">COLDPLA-heavern Y</p>
+          </div>
+        </div> -->
+        <!-- <div class="songcategory">song by categories <button class="seeall">see all</button></div> -->
+
+        <!-- <div class="categories">
+          <a href=""><button class="categorybtn">bangla<button></a>
+           <a href=""><button class="categorybtn"  >hindi</button></a>
+          <a href=""><button class="categorybtn">english</button></a>
+          <a href=""><button class="categorybtn">Creator's favourite</button></a>
+          <a href=""><button class="categorybtn">artists</button></a>
+
+
+        </div> -->
+
+           </div>
+
+           <div class="songslielem">
+            <div class="songslielemheading">
+              <h1>all songs</h1>
+              <h1>sisme</h1>
+            </div>
+
+            <div class="aboveitems"></div>
+          </div>
+
+
+
+
+          <div class="playlistelem">
+
+          <div class="allplaylistname">
+            <h1>playlists</h1>
+            <h1>sisme</h1>
+          </div>
+
+          <div class="topmostcontainer">
+          <div class="topcontainer"></div>
+
+      </div>
+      <div class="lowerplaylist">
+      </div>
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="aboutuselem">
+            <p class="pinabout">hey guys <br>
+              it is my first github project
+              <h1>-RAHIN ISLAM</h1>
+            </p>
+          </div>
+
+         <!-- </div>
+
+
+           </div> -->
+
+<!-- begining of masterplay -->
+
+        <div class="masterplay">
+            <div class="musicelements">
+                <i class="fa-solid fa-backward-step" id="backbtn"></i>
+                <i class="fa-solid fa-circle-play" id="playbtn"></i>
+                <i class="fa-solid fa-forward-step" id="forwardboo"></i>
+                <!-- <i class="fa-solid fa-rotate" id="rotate"></i> -->
+
+                  <i class="fa-solid fa-volume-high" id="volume"> </i>
+                  <input type="range" value="1" min="0" max="1" step="0.2" class="rangevol">
+
+
+
+                <i class="fa-solid fa-cloud-arrow-down"></i>
+
+            </div>
+            <div class="playingtime"> <input type="range" class="rangetime" value="0">
+              <span class="duracurr">project BY Rahin</span>
+
+    </div>
+    <div class="songdetails">
+      <h2></h2>
+      <span></span> </div>
+      <img src="t.gif" alt="playing" class="playinggif">
+
+    </div>
+    <!-- ending of masterplay -->
+
+
+    </header>
+
+
+</body>
+<script src="audio.js"></script>
+</html>
