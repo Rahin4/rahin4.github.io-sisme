@@ -1,4 +1,23 @@
+# Ataharul Islam Rahin - Portfolio
 
-this is an simple vanilla javascript project a music site .which has the functionality of playing music ,pause .forward ,backward  ad all the functionality i added.
-the display: block and display:hidden logic is the backbone of the project .
-just simply pull the repository and you can edit  or review my code . 
+Personal portfolio website for my work in economics, AI research, data analysis, and software development.
+
+## Live Site
+
+https://rahin4.github.io
+
+## Featured Areas
+
+- Applied economics and energy economics
+- AI and labor-market research
+- Econometrics and causal analysis
+- Python and data science projects
+- JavaScript and full-stack development
+
+## Tech Enthusiast
+
+I am pursuing a career in economics and AI research while building practical software projects to develop and share technical skills.
+
+## Local Preview
+
+Open `index.html` in a browser or serve the repository with a local static server.
