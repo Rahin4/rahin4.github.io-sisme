@@ -6,7 +6,7 @@
 
 A small, lovingly curated music player for the songs that stay with you.
 
-[**Open Sisme ↗**](https://rahin4.github.io/music.html)
+[**Open Sisme ↗**](https://rahin4.github.io/sisme/)
 
 <br>
 
